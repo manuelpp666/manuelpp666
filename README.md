@@ -1,21 +1,16 @@
-### Hola, soy Emmanuel Puicon Rivera 👋
+# 💫 About Me:
+🔭 Actualmente trabajo en soluciones backend y aplicaciones multiplataforma (Python / FastAPI, Next.js).<br>👯 Busco colaborar en proyectos de arquitectura de software, backend o IA aplicada.<br>🌱 Actualmente estoy aprendiendo fundamentos de Redes de Datos, Machine Learning y Deep Learning.<br>💬 Pregúntame sobre APIs REST, PostgreSQL, FastAPI y Python.<br>📫 Correo: emmanuelpuicon11@gmail.com
 
-Estudiante de VIII ciclo de **Ingeniería de Sistemas y Computación (USAT)** en Lambayeque, Perú.  
-Enfocado en **arquitectura backend, redes e infraestructura, y aplicaciones con IA aplicada**.
 
-#### 🚀 Proyectos Destacados
-- **[ProyectoAmancio](https://github.com/manuelpp666/ProyectoAmancio) & [ProyectoAmancio-Backend](https://github.com/manuelpp666/ProyectoAmancio-Backend):** Sistema web informativo, gestión académica y campus virtual en producción (`amanciovarona.com`) con **Next.js, TypeScript, FastAPI y PostgreSQL**.
-- **[ARTAI](https://github.com/manuelpp666/ARTAI):** Inteligencia artificial enfocada en arte, desde pinturas renacentistas hasta arte moderno (**Python**).
-- **[Juego de Ajedrez con IA](https://github.com/manuelpp666/Juego-de-Ajedrez-con-IA-con-Python):** Motor de ajedrez en **Python** con IA inspirada en Deep Blue (búsqueda y evaluación heurística).
+## 🌐 Socials:
+[![email](https://img.shields.io/badge/Email-D14836?logo=gmail&logoColor=white)](mailto:emmanuelpuicon11@gmail.com) 
 
-#### 🛠️ Tecnologías y Herramientas
-- **Lenguajes:** Python, TypeScript / JavaScript
-- **Backend & Web:** FastAPI, Flask, Next.js, React, APIs REST, Middlewares de seguridad
-- **Bases de datos:** PostgreSQL, MySQL, Supabase, SQLite
-- **Redes e Infraestructura:** Modelo OSI, TCP/IP, VLANs, Cisco Packet Tracer, Wireshark
-- **Datos & IA:** Pandas, Scikit-learn, fundamentos de Machine Learning y Deep Learning
+# 💻 Tech Stack:
+![JavaScript](https://img.shields.io/badge/javascript-%23323330.svg?style=for-the-badge&logo=javascript&logoColor=%23F7DF1E) ![FastAPI](https://img.shields.io/badge/FastAPI-005571?style=for-the-badge&logo=fastapi) ![Pandas](https://img.shields.io/badge/pandas-%23150458.svg?style=for-the-badge&logo=pandas&logoColor=white) ![GitHub](https://img.shields.io/badge/github-%23121011.svg?style=for-the-badge&logo=github&logoColor=white)
+# 📊 GitHub Stats:
+![](https://github-readme-stats.shion.dev/api?username=manuelpp666&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false)<br/>
+![](https://streak-stats.demolab.com/?user=manuelpp666&theme=tokyonight&hide_border=false)<br/>
+![](https://github-readme-stats.shion.dev/api/top-langs/?username=manuelpp666&theme=tokyonight&hide_border=false&include_all_commits=false&count_private=false&layout=compact)
 
-#### 📫 Contacto
-- **Email:** emmanuelpuicon11@gmail.com
-- **Ubicación:** Lambayeque, Perú
+<!-- Proudly created with GPRM ( https://gprm.itsvg.in ) -->
 
